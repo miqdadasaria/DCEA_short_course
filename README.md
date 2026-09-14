@@ -1,4 +1,4 @@
-# Distributional Cost-Effectiveness Analysis: A short interactive exercise
+# Distributional Cost-Effectiveness Analysis: A short interactive exercise on Slimstatin
 
 A self-contained exercise that guides you through a complete Distributional Cost-Effectiveness Analysis (DCEA) using a fictional worked example. Designed for practitioners and students with a background in standard health economic evaluation who want to develop hands-on skills in equity-weighted analysis.
 
